@@ -1,4 +1,3 @@
-## Installation
 ### Dependencies
 - [git](https://git-scm.com/).
 - [Docker Desktop](https://www.docker.com/products/docker-desktop). 
