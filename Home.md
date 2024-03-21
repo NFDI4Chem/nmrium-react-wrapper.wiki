@@ -10,20 +10,8 @@ Currently, NMRium is integrated into nmrXiv, and Chemotion via nmrium-react-wrap
 
 #### Production
 
-[https://nmrium.nmrxiv.org](https://nmrium.nmrxiv.org) (currently vPRE-RELEASE - v0.33.0)
+[nodejs.nmrxiv.org](https://nodejs.nmrxiv.org/)
 
 #### Development
 
-[https://nmriumdev.nmrxiv.org](https://nmriumdev.nmrxiv.org) (latest)
-
-#### For older/specific versions
-
-[https://nmrium.nmrxiv.org/v0.33.0](https://nmrium.nmrxiv.org/v0.33.0)
-
-[https://nmrium.nmrxiv.org/v0.34.0](https://nmrium.nmrxiv.org/v0.34.0)
-
-### Embed
-
-```
-<iframe href='https://nmriumdev.nmrxiv.org' height="500" width="100%"></iframe>
-```
+[nodejsdev.nmrxiv.org](https://nodejsdev.nmrxiv.org/)
